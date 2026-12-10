@@ -28,8 +28,6 @@ const SECONDARY_FILTERS = [
   "Debate","Language Exchange","Business","Travel",
 ];
 
-const NAV_TABS = ["Voice", "Live", "Explore"];
-
 const HOME_BANNERS = [
   { src: "/banner1.png", title: "Hall of Fame" },
   { src: "/banner2.png", title: "Winter Mystery Box" },
@@ -525,7 +523,6 @@ export default function HomePage() {
   const [selectedSecondaryFilters, setSelectedSecondaryFilters] = useState<string[]>([]);
   const [showSecondaryFilters, setShowSecondaryFilters] = useState(false);
   const [showAllPrimaryFilters, setShowAllPrimaryFilters] = useState(false);
-  const [activeTab, setActiveTab] = useState("Voice");
   const [isCreateRoomOpen, setIsCreateRoomOpen] = useState(false);
 
   const [rooms, setRooms] = useState<LiveRoom[]>([]);

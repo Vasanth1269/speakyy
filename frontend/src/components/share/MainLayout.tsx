@@ -12,8 +12,6 @@ import {
   Settings,
   Plus,
   LogOut,
-  Menu,
-  X,
   MoreHorizontal,
 } from "lucide-react";
 import AvatarWithFlag from "./AvatarWithFlag";

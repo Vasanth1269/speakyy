@@ -18,8 +18,6 @@ import {
 } from "../services/friend.service";
 
 
-const PRIMARY_FILTERS = ["All", "Nearby", "Serious Learners", "City", "Gender"];
-
 const COUNTRY_CODE_MAP: Record<string, string> = {
   "united states": "us",
   usa: "us",
@@ -270,7 +268,6 @@ export default function ConnectionsPage() {
   const [error, setError] = useState<string | null>(null);
   const navigate = useNavigate();
 
-  const [selectedPrimaryFilter, setSelectedPrimaryFilter] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");
   const presenceByUserId = usePresenceStatusMap(suggestions.map((user) => user.id));
 
