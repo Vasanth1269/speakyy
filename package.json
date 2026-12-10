@@ -1,0 +1,10 @@
+{
+  "name": "speakyy",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --names \"Frontend,Backend\" --prefix \"[{name}]\" --prefix-colors \"green,blue\" \"npm --prefix frontend run dev\" \"npm --prefix backend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

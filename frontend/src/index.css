@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #20232D;
+  --color-surface: #2C303E;
+  --color-surface-muted: #181A1F;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #B8BBC3;
+  --color-text-muted: #80828A;
+  --color-primary: #0060FC;
+  --color-primary-hover: #287BFF;
+  --color-secondary: #00C9E8;
+  --color-border: #3C3F47;
+  --color-success: #27B593;
+  --color-warning: #F9AF48;
+  --color-danger: #C94655;
+  --color-avatar-ring: #0060FC;
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --background: #20232D;
+  --surface: #2C303E;
+  --surface-muted: #181A1F;
+  --text-primary: #FFFFFF;
+  --text-secondary: #B8BBC3;
+  --text-muted: #80828A;
+  --primary: #0060FC;
+  --primary-hover: #287BFF;
+  --secondary: #00C9E8;
+  --border: #3C3F47;
+  --success: #27B593;
+  --warning: #F9AF48;
+  --danger: #C94655;
+  --avatar-ring: #0060FC;
+  --avatar-fallback-1: #1D4ED8;
+  --avatar-fallback-2: #6B21A8;
+  --avatar-fallback-3: #9F1239;
+  --avatar-fallback-4: #166534;
+  --avatar-fallback-5: #9A3412;
+  --avatar-fallback-6: #115E59;
+  --avatar-fallback-7: #3730A3;
+  --avatar-fallback-8: #854D0E;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Hide scrollbar but allow scrolling */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

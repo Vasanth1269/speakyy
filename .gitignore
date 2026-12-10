@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Context and project documentation
+context/
