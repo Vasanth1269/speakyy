@@ -8,7 +8,9 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "db:migrate": "tsx scripts/migrate.ts",
-    "verify:profile": "tsx scripts/verify-profile-api.ts"
+    "verify:profile": "tsx scripts/verify-profile-api.ts",
+    "verify:auth-security": "tsx scripts/verify-auth-security.ts",
+    "verify:auth-session": "tsx scripts/verify-auth-session.ts"
   },
   "dependencies": {
     "@speake/contracts": "file:../packages/contracts",

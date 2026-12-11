@@ -7,12 +7,16 @@ const refreshTokenCookie = "speake_refresh_token";
 const accessTokenMaxAge = 60 * 60;
 const refreshTokenMaxAge = 60 * 60 * 24 * 30;
 
-const cookieOptions = {
-  httpOnly: true,
-  secure: process.env.NODE_ENV === "production",
-  sameSite: "lax" as const,
-  path: "/",
-};
+function getCookieOptions() {
+  const isProduction = process.env.NODE_ENV === "production";
+
+  return {
+    httpOnly: true,
+    secure: isProduction,
+    sameSite: isProduction ? ("none" as const) : ("lax" as const),
+    path: "/",
+  };
+}
 
 export function getAuthCookies(request: Request): {
   accessToken: string | undefined;
@@ -27,7 +31,12 @@ export function getAuthCookies(request: Request): {
   
 }
 
-export function setAuthCookies(response: Response, session: Session): void {
+export function setAuthCookies(
+  response: Response,
+  session: Pick<Session, "access_token" | "refresh_token">,
+): void {
+  const cookieOptions = getCookieOptions();
+
   response.append(
     "Set-Cookie",
     stringifySetCookie({
@@ -49,6 +58,8 @@ export function setAuthCookies(response: Response, session: Session): void {
 }
 
 export function clearAuthCookies(response: Response): void {
+  const cookieOptions = getCookieOptions();
+
   response.append(
     "Set-Cookie",
     stringifySetCookie({
